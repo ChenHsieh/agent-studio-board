@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:52:49+00:00",
+ "generated": "2026-12-14T17:02:20+00:00",
  "ops": {
   "count": 8,
   "notes": [
@@ -55,7 +55,7 @@
   },
   "codexPaused": false,
   "minutesRemaining": 660,
-  "estimatedFinish": "2026-12-14T22:52:49+00:00",
+  "estimatedFinish": "2026-12-14T23:02:20+00:00",
   "estimateMinutes": 360
  },
  "lanes": [
@@ -15024,10 +15024,10 @@
   },
   {
    "nextTask": null,
-   "costTotalUsd": 32.4,
+   "costTotalUsd": 75.6,
    "latestChange": {
-    "text": "tapslide- live : a tap that slides up to 12 px still picks up/drops a treasure (slid taps...",
-    "at": "2026-10-18T13:48:12+00:00"
+    "text": "fix: result card keeps Next, Again and Share on one row on small phones, no page scroll",
+    "at": "2026-11-27T15:32:32+00:00"
    },
    "promo": null,
    "why": "A flyer for a weekday show-and-tell of cute things and socks, and a photo of flower-shaped cookies in a clear jar.",
@@ -15037,7 +15037,7 @@
     "resting": false,
     "regressed": false,
     "reviseRound": 0,
-    "daysInState": 57
+    "daysInState": 17
    },
    "waitingOn": "none",
    "id": "jar-stage",
@@ -15061,7 +15061,7 @@
    "archivedKind": "",
    "archivedNote": "",
    "firstSeen": "2026-10-15T22:34:25+00:00",
-   "lastChange": "2026-10-18T13:48:12+00:00",
+   "lastChange": "2026-11-27T15:32:32+00:00",
    "cost": {
     "apiUsd": 0.0,
     "codexRuns": 0,
@@ -15070,9 +15070,9 @@
     "codexTokens": 0,
     "codexUsdEst": 0.0,
     "claudeUsdEst": 0.0,
-    "earlierRounds": 9,
-    "earlierUsdEst": 32.4,
-    "totalUsdEst": 32.4
+    "earlierRounds": 21,
+    "earlierUsdEst": 75.6,
+    "totalUsdEst": 75.6
    },
    "tasks": [],
    "taskCounts": {
@@ -15086,10 +15086,64 @@
    "inProgress": false,
    "history": [
     {
+     "at": "2026-11-27T15:32:32+00:00",
+     "ok": true,
+     "note": "fix: result card keeps Next, Again and Share on one row on small phones, no page scroll",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-11-27T11:54:55+00:00",
+     "ok": true,
+     "note": "fix: text on the first card and Levels is easier to read, and quiet buttons show their pressed tint",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-11-27T10:13:02+00:00",
+     "ok": true,
+     "note": "fix: Chinese screens no longer show English, and the page language is zh-Hant-TW",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-11-27T08:36:22+00:00",
+     "ok": true,
+     "note": "fix: every button shows a pressed state the moment a finger lands",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-10-25T03:54:22+00:00",
+     "ok": true,
+     "note": "'Why this exists' section and no link to or mention of the hub page (P1PL00 rollout)",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-10-25T03:49:53+00:00",
+     "ok": true,
+     "note": "top-left mark names the game, not the hub; tally test follows (no-hub rule)",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-10-25T01:28:02+00:00",
+     "ok": true,
+     "note": "No accidental zoom on phones:",
+     "source": "main commit"
+    },
+    {
      "at": "2026-10-18T13:48:12+00:00",
      "ok": true,
      "note": "tapslide- live : a tap that slides up to 12 px still picks up/drops a treasure (slid taps did nothing); test/tap_slide.mjs; playable_gate fails identically before/after (cannot play tap-then-tap), GATE_ISSUES.md",
      "source": "board note"
+    },
+    {
+     "at": "2026-10-18T13:25:36+00:00",
+     "ok": true,
+     "note": "fix: a tap that slides while the finger lifts still picks up a treasure",
+     "source": "main commit"
+    },
+    {
+     "at": "2026-10-18T12:20:01+00:00",
+     "ok": true,
+     "note": "fix: remove assisted gate moves",
+     "source": "main commit"
     },
     {
      "at": "2026-10-18T12:15:00+00:00",
@@ -15101,42 +15155,6 @@
      "at": "2026-10-17T21:41:35+00:00",
      "ok": true,
      "note": "holding a button or the board no longer selects text or opens the iPhone callout; hold test added",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-16T09:09:58+00:00",
-     "ok": true,
-     "note": "IMPROVED 8/8",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-16T00:14:40+00:00",
-     "ok": true,
-     "note": "LIVE https://chenhsieh.github.io/jar-stage/ (by hand after Claude rescue, 19:14; codex pre-publish pass skipped: codex usage limit until Oct 22)",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-15T23:04:35+00:00",
-     "ok": true,
-     "note": "NOT_PUBLISHED (auto): checks not green, see",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-15T22:50:59+00:00",
-     "ok": true,
-     "note": "playable gate PASS round 1",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-15T22:34:55+00:00",
-     "ok": true,
-     "note": "build start in",
-     "source": "board note"
-    },
-    {
-     "at": "2026-10-15T22:34:25+00:00",
-     "ok": true,
-     "note": "START job V1=",
      "source": "board note"
     }
    ]
@@ -17241,7 +17259,7 @@
     "resting": true,
     "regressed": false,
     "reviseRound": 2,
-    "daysInState": 44
+    "daysInState": 45
    },
    "waitingOn": "none",
    "id": "lie-flat",
@@ -18881,7 +18899,7 @@
     "resting": true,
     "regressed": false,
     "reviseRound": 1,
-    "daysInState": 18
+    "daysInState": 19
    },
    "waitingOn": "none",
    "id": "makeshift-chair",
@@ -19624,7 +19642,7 @@
     "resting": true,
     "regressed": false,
     "reviseRound": 0,
-    "daysInState": 16
+    "daysInState": 17
    },
    "waitingOn": "none",
    "id": "matchmaker-chat",
